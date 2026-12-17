@@ -1,0 +1,308 @@
+[
+  {
+    "application_id": "APP-0001",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "file": "doc1.pdf",
+        "doc_type": "income_certificate",
+        "language": "es",
+        "format": "pdf",
+        "truth": {
+          "name": "Estela Calvo",
+          "father_name": "Fito Calvo",
+          "annual_income": 76900.0,
+          "issue_date": "2024-08-08",
+          "valid_until": "2025-08-08"
+        }
+      },
+      {
+        "file": "doc2.pdf",
+        "doc_type": "academic_record",
+        "language": "es",
+        "format": "pdf",
+        "truth": {
+          "name": "Estela Calvo",
+          "dob": "2004-11-11",
+          "institution": "Instituto Politécnico Costa Azul",
+          "academic_year": "2026-2027",
+          "percentage": 82.49
+        }
+      },
+      {
+        "file": "doc3.png",
+        "doc_type": "bonafide_certificate",
+        "language": "es",
+        "format": "scan",
+        "truth": {
+          "name": "Estela Calvo",
+          "institution": "Universidad de Valdemar",
+          "course": "Grado en Ingeniería Electrónica",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-11-15"
+        }
+      },
+      {
+        "file": "doc4.pdf",
+        "doc_type": "identity_proof",
+        "language": "es",
+        "format": "pdf",
+        "truth": {
+          "name": "Estela Calvo",
+          "dob": "2004-11-11",
+          "id_number": "T4186027"
+        }
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "institution_mismatch",
+        "doc_type": "bonafide_certificate",
+        "field": "institution"
+      },
+      {
+        "type": "expired_certificate",
+        "doc_type": "income_certificate",
+        "field": "issue_date"
+      }
+    ],
+    "benign_variants": []
+  },
+  {
+    "application_id": "APP-0002",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "file": "doc1.png",
+        "doc_type": "income_certificate",
+        "language": "en",
+        "format": "scan",
+        "truth": {
+          "name": "Jayne Quinn",
+          "father_name": "Abdul Quinn",
+          "annual_income": 212900.0,
+          "issue_date": "2026-06-09",
+          "valid_until": "2027-06-09"
+        }
+      },
+      {
+        "file": "doc2.pdf",
+        "doc_type": "bonafide_certificate",
+        "language": "es",
+        "format": "pdf",
+        "truth": {
+          "name": "Jayne Quinn",
+          "institution": "Universidad de Valdemar",
+          "course": "Grado en Informática",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-10-03"
+        }
+      },
+      {
+        "file": "doc3.pdf",
+        "doc_type": "identity_proof",
+        "language": "en",
+        "format": "pdf",
+        "truth": {
+          "name": "Jayne Quinn",
+          "dob": "2007-07-18",
+          "id_number": "A5526408"
+        }
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "missing_document",
+        "doc_type": "academic_record"
+      }
+    ],
+    "benign_variants": [
+      {
+        "type": "accent_stripped",
+        "doc_type": "income_certificate"
+      }
+    ]
+  },
+  {
+    "application_id": "APP-0003",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "file": "doc1.pdf",
+        "doc_type": "identity_proof",
+        "language": "fr",
+        "format": "pdf",
+        "truth": {
+          "name": "June Davis",
+          "dob": "2006-10-08",
+          "id_number": "M9908762"
+        }
+      },
+      {
+        "file": "doc2.pdf",
+        "doc_type": "income_certificate",
+        "language": "en",
+        "format": "pdf",
+        "truth": {
+          "name": "June Davis",
+          "father_name": "Stanley Davis",
+          "annual_income": 154400.0,
+          "issue_date": "2026-09-05",
+          "valid_until": "2027-09-05"
+        }
+      },
+      {
+        "file": "doc3.png",
+        "doc_type": "bonafide_certificate",
+        "language": "fr",
+        "format": "scan",
+        "truth": {
+          "name": "June Davis",
+          "institution": "Université de Valbonne",
+          "course": "Licence d'économie",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-10-29"
+        }
+      },
+      {
+        "file": "doc4.pdf",
+        "doc_type": "academic_record",
+        "language": "fr",
+        "format": "pdf",
+        "truth": {
+          "name": "June Davis",
+          "dob": "2006-10-08",
+          "institution": "Université de Valbonne",
+          "academic_year": "2026-2027",
+          "percentage": 65.84
+        }
+      }
+    ],
+    "planted_errors": [],
+    "benign_variants": []
+  },
+  {
+    "application_id": "APP-0004",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "file": "doc1.pdf",
+        "doc_type": "identity_proof",
+        "language": "de",
+        "format": "pdf",
+        "truth": {
+          "name": "Imre Neuschäfer",
+          "dob": "2007-09-14",
+          "id_number": "X8229223"
+        }
+      },
+      {
+        "file": "doc2.png",
+        "doc_type": "income_certificate",
+        "language": "de",
+        "format": "scan",
+        "truth": {
+          "name": "Imre Neuschäfer",
+          "father_name": "Enrico Neuschäfer",
+          "annual_income": 327900.0,
+          "issue_date": "2026-08-01",
+          "valid_until": "2027-08-01"
+        }
+      },
+      {
+        "file": "doc3.pdf",
+        "doc_type": "academic_record",
+        "language": "de",
+        "format": "pdf",
+        "truth": {
+          "name": "Imre O. Neuschäfer",
+          "dob": "2009-02-17",
+          "institution": "Hochschule Rheinfeld",
+          "academic_year": "2026-2027",
+          "percentage": 68.69
+        }
+      },
+      {
+        "file": "doc4.pdf",
+        "doc_type": "bonafide_certificate",
+        "language": "de",
+        "format": "pdf",
+        "truth": {
+          "name": "Imre Neuschäfer",
+          "institution": "Hochschule Rheinfeld",
+          "course": "B.A. Volkswirtschaft",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-11-06"
+        }
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "dob_mismatch",
+        "doc_type": "academic_record",
+        "field": "dob"
+      },
+      {
+        "type": "income_exceeds_limit",
+        "doc_type": "income_certificate",
+        "field": "annual_income"
+      }
+    ],
+    "benign_variants": [
+      {
+        "type": "middle_initial",
+        "doc_type": "academic_record"
+      }
+    ]
+  },
+  {
+    "application_id": "APP-0005",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "file": "doc1.pdf",
+        "doc_type": "identity_proof",
+        "language": "fr",
+        "format": "pdf",
+        "truth": {
+          "name": "Wieland Fechner",
+          "dob": "2006-01-08",
+          "id_number": "T2388693"
+        }
+      },
+      {
+        "file": "doc2.png",
+        "doc_type": "income_certificate",
+        "language": "en",
+        "format": "scan",
+        "truth": {
+          "name": "Wieland Fechner",
+          "father_name": "Ramazan Fechner",
+          "annual_income": 47400.0,
+          "issue_date": "2026-05-20",
+          "valid_until": "2027-05-20"
+        }
+      },
+      {
+        "file": "doc3.pdf",
+        "doc_type": "academic_record",
+        "language": "en",
+        "format": "pdf",
+        "truth": {
+          "name": "Wieland Fechner",
+          "dob": "2006-01-08",
+          "institution": "Lakeview Institute of Technology",
+          "academic_year": "2026-2027",
+          "percentage": 87.89
+        }
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "missing_document",
+        "doc_type": "bonafide_certificate"
+      }
+    ],
+    "benign_variants": []
+  }
+]

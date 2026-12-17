@@ -1,0 +1,33 @@
+# Rules for one scholarship / application scheme. Edit to match a real scheme.
+scheme_name: "Demo Merit-cum-Means Scholarship"
+
+required_documents:
+  - identity_proof
+  - income_certificate
+  - academic_record
+  - bonafide_certificate
+
+# Fields each document type is expected to contain.
+document_fields:
+  identity_proof: [name, dob, id_number]
+  income_certificate: [name, father_name, annual_income, issue_date, valid_until]
+  academic_record: [name, dob, institution, academic_year, percentage]
+  bonafide_certificate: [name, institution, course, academic_year, issue_date]
+
+# Cross-document consistency checks: field -> document types to compare.
+cross_checks:
+  name: [identity_proof, income_certificate, academic_record, bonafide_certificate]
+  dob: [identity_proof, academic_record]
+  institution: [academic_record, bonafide_certificate]
+
+eligibility:
+  income_limit: 250000          # same currency assumed across documents
+  min_percentage: 60
+  income_certificate_max_age_days: 365
+
+thresholds:
+  name_match: 88                # fuzzy score (0-100) at or above = same person
+  name_possible_variant: 75     # between this and name_match = flag as low-severity variant
+  name_token_max_edits: 1       # a name part needing more character edits than this = different name
+  institution_match: 85
+  human_review_confidence: 0.75 # findings below this confidence are marked for human review

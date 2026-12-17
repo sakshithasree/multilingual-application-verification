@@ -1,0 +1,155 @@
+{
+  "applications": 150,
+  "documents": 583,
+  "system": {
+    "name_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 18,
+      "fp": 0,
+      "fn": 0
+    },
+    "dob_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0
+    },
+    "institution_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 19,
+      "fp": 0,
+      "fn": 0
+    },
+    "income_exceeds_limit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 17,
+      "fp": 0,
+      "fn": 0
+    },
+    "expired_certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0
+    },
+    "missing_document": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 17,
+      "fp": 0,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 100,
+      "fp": 0,
+      "fn": 0
+    },
+    "false_alarm_rate_clean_apps": 0.0,
+    "false_alarm_rate_benign_variant_apps": 0.0
+  },
+  "baseline": {
+    "name_mismatch": {
+      "precision": 0.111,
+      "recall": 0.111,
+      "f1": 0.111,
+      "tp": 2,
+      "fp": 16,
+      "fn": 16
+    },
+    "dob_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 14
+    },
+    "institution_mismatch": {
+      "precision": 0.75,
+      "recall": 0.158,
+      "f1": 0.261,
+      "tp": 3,
+      "fp": 1,
+      "fn": 16
+    },
+    "income_exceeds_limit": {
+      "precision": 1.0,
+      "recall": 0.176,
+      "f1": 0.3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 14
+    },
+    "expired_certificate": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.333,
+      "tp": 3,
+      "fp": 0,
+      "fn": 12
+    },
+    "missing_document": {
+      "precision": 0.116,
+      "recall": 1.0,
+      "f1": 0.209,
+      "tp": 17,
+      "fp": 129,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 0.161,
+      "recall": 0.28,
+      "f1": 0.204,
+      "tp": 28,
+      "fp": 146,
+      "fn": 72
+    },
+    "false_alarm_rate_clean_apps": 0.94,
+    "false_alarm_rate_benign_variant_apps": 1.0
+  },
+  "field_accuracy_by_language": {
+    "de": 0.998,
+    "en": 0.993,
+    "es": 0.993,
+    "fr": 0.994
+  },
+  "field_accuracy_by_format": {
+    "pdf": 1.0,
+    "scan": 0.981
+  },
+  "field_accuracy_by_field": {
+    "academic_year": 1.0,
+    "annual_income": 1.0,
+    "course": 1.0,
+    "dob": 0.997,
+    "father_name": 1.0,
+    "id_number": 0.987,
+    "institution": 0.986,
+    "issue_date": 0.997,
+    "name": 0.99,
+    "percentage": 1.0,
+    "valid_until": 1.0
+  },
+  "doc_type_accuracy_by_language": {
+    "de": 1.0,
+    "en": 1.0,
+    "es": 1.0,
+    "fr": 1.0
+  },
+  "language_id_accuracy": 1.0,
+  "errors": []
+}

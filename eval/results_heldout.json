@@ -1,0 +1,308 @@
+{
+  "applications": 100,
+  "documents": 392,
+  "system": {
+    "name_mismatch": {
+      "precision": 0.917,
+      "recall": 1.0,
+      "f1": 0.957,
+      "tp": 11,
+      "fp": 1,
+      "fn": 0
+    },
+    "dob_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0
+    },
+    "institution_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0
+    },
+    "income_exceeds_limit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0
+    },
+    "expired_certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+    },
+    "missing_document": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 0.985,
+      "recall": 1.0,
+      "f1": 0.992,
+      "tp": 64,
+      "fp": 1,
+      "fn": 0
+    },
+    "false_alarm_rate_clean_apps": 0.022,
+    "false_alarm_rate_benign_variant_apps": 0.0
+  },
+  "baseline": {
+    "name_mismatch": {
+      "precision": 0.167,
+      "recall": 0.182,
+      "f1": 0.174,
+      "tp": 2,
+      "fp": 10,
+      "fn": 9
+    },
+    "dob_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12
+    },
+    "institution_mismatch": {
+      "precision": 1.0,
+      "recall": 0.385,
+      "f1": 0.556,
+      "tp": 5,
+      "fp": 0,
+      "fn": 8
+    },
+    "income_exceeds_limit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 11
+    },
+    "expired_certificate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 9
+    },
+    "missing_document": {
+      "precision": 0.082,
+      "recall": 1.0,
+      "f1": 0.151,
+      "tp": 8,
+      "fp": 90,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 0.13,
+      "recall": 0.234,
+      "f1": 0.168,
+      "tp": 15,
+      "fp": 100,
+      "fn": 49
+    },
+    "false_alarm_rate_clean_apps": 1.0,
+    "false_alarm_rate_benign_variant_apps": 1.0
+  },
+  "field_accuracy_by_language": {
+    "de": 0.994,
+    "en": 0.991,
+    "es": 0.996,
+    "fr": 0.984
+  },
+  "field_accuracy_by_format": {
+    "pdf": 1.0,
+    "scan": 0.983
+  },
+  "field_accuracy_by_field": {
+    "academic_year": 1.0,
+    "annual_income": 1.0,
+    "course": 1.0,
+    "dob": 1.0,
+    "father_name": 0.979,
+    "id_number": 0.92,
+    "institution": 1.0,
+    "issue_date": 1.0,
+    "name": 0.987,
+    "percentage": 1.0,
+    "valid_until": 1.0
+  },
+  "doc_type_accuracy_by_language": {
+    "de": 1.0,
+    "en": 1.0,
+    "es": 1.0,
+    "fr": 1.0
+  },
+  "doc_type_accuracy_by_format": {
+    "pdf": 1.0,
+    "scan": 1.0
+  },
+  "extractors": "rules,layout,context",
+  "language_id_accuracy": 1.0,
+  "errors": [
+    {
+      "application_id": "APP-0009",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "course",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "id_number",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "annual_income",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "valid_until",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    }
+  ]
+}

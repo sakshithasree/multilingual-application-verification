@@ -1,0 +1,99 @@
+# Multilingual configuration.
+# To add a language: copy one block, give it a new ISO code, and translate the
+# document titles and field labels. Nothing else in the code needs to change.
+#   tesseract: Tesseract traineddata code (fallback OCR engine)
+#   paddle:    PaddleOCR language code (primary OCR engine)
+#   date_format / number formats are only used by the synthetic data generator.
+
+languages:
+  en:
+    name: English
+    tesseract: eng
+    paddle: en
+    issuer: "Demo Civic Office"
+    doc_titles:
+      identity_proof: ["IDENTITY CARD", "IDENTITY PROOF"]
+      income_certificate: ["INCOME CERTIFICATE"]
+      academic_record: ["ACADEMIC RECORD", "MARK SHEET", "TRANSCRIPT OF RECORDS"]
+      bonafide_certificate: ["BONAFIDE CERTIFICATE", "CERTIFICATE OF ENROLMENT"]
+    fields:
+      name: ["Full name", "Name of the student", "Name"]
+      father_name: ["Father's name", "Name of father", "Parent's name"]
+      dob: ["Date of birth"]
+      id_number: ["ID number", "Document number"]
+      annual_income: ["Annual family income", "Annual income"]
+      issue_date: ["Date of issue", "Issued on"]
+      valid_until: ["Valid until", "Valid till"]
+      institution: ["Institution", "Name of institution", "College"]
+      course: ["Course", "Programme"]
+      academic_year: ["Academic year"]
+      percentage: ["Overall percentage", "Percentage"]
+
+  fr:
+    name: Français
+    tesseract: fra
+    paddle: fr
+    issuer: "Mairie de démonstration"
+    doc_titles:
+      identity_proof: ["CARTE D'IDENTITÉ", "PIÈCE D'IDENTITÉ"]
+      income_certificate: ["ATTESTATION DE REVENUS", "CERTIFICAT DE REVENUS"]
+      academic_record: ["RELEVÉ DE NOTES", "BULLETIN DE NOTES"]
+      bonafide_certificate: ["CERTIFICAT DE SCOLARITÉ", "ATTESTATION D'INSCRIPTION"]
+    fields:
+      name: ["Nom complet", "Nom et prénom", "Nom de l'étudiant"]
+      father_name: ["Nom du père"]
+      dob: ["Date de naissance"]
+      id_number: ["Numéro du document", "Numéro d'identité"]
+      annual_income: ["Revenu annuel du foyer", "Revenu annuel"]
+      issue_date: ["Date de délivrance", "Délivré le"]
+      valid_until: ["Valable jusqu'au", "Valide jusqu'au"]
+      institution: ["Établissement"]
+      course: ["Formation", "Filière"]
+      academic_year: ["Année universitaire", "Année scolaire"]
+      percentage: ["Pourcentage global", "Moyenne générale"]
+
+  de:
+    name: Deutsch
+    tesseract: deu
+    paddle: german
+    issuer: "Demo-Bürgeramt"
+    doc_titles:
+      identity_proof: ["PERSONALAUSWEIS", "IDENTITÄTSNACHWEIS"]
+      income_certificate: ["EINKOMMENSBESCHEINIGUNG", "EINKOMMENSNACHWEIS"]
+      academic_record: ["NOTENÜBERSICHT", "LEISTUNGSNACHWEIS"]
+      bonafide_certificate: ["IMMATRIKULATIONSBESCHEINIGUNG", "SCHULBESCHEINIGUNG"]
+    fields:
+      name: ["Vollständiger Name", "Name des Studierenden"]
+      father_name: ["Name des Vaters"]
+      dob: ["Geburtsdatum"]
+      id_number: ["Ausweisnummer", "Dokumentnummer"]
+      annual_income: ["Jährliches Haushaltseinkommen", "Jahreseinkommen"]
+      issue_date: ["Ausstellungsdatum", "Ausgestellt am"]
+      valid_until: ["Gültig bis"]
+      institution: ["Bildungseinrichtung", "Hochschule"]
+      course: ["Studiengang", "Bildungsgang"]
+      academic_year: ["Studienjahr", "Schuljahr"]
+      percentage: ["Gesamtprozentsatz", "Gesamtergebnis in Prozent"]
+
+  es:
+    name: Español
+    tesseract: spa
+    paddle: es
+    issuer: "Ayuntamiento de demostración"
+    doc_titles:
+      identity_proof: ["DOCUMENTO DE IDENTIDAD", "CÉDULA DE IDENTIDAD"]
+      income_certificate: ["CERTIFICADO DE INGRESOS"]
+      academic_record: ["CERTIFICADO DE NOTAS", "EXPEDIENTE ACADÉMICO"]
+      bonafide_certificate: ["CERTIFICADO DE MATRÍCULA", "CONSTANCIA DE ESTUDIOS"]
+    fields:
+      name: ["Nombre completo", "Nombre del estudiante"]
+      father_name: ["Nombre del padre"]
+      dob: ["Fecha de nacimiento"]
+      id_number: ["Número de documento"]
+      annual_income: ["Ingresos anuales del hogar", "Ingresos anuales"]
+      issue_date: ["Fecha de expedición", "Expedido el"]
+      valid_until: ["Válido hasta"]
+      institution: ["Institución", "Centro educativo"]
+      course: ["Curso", "Titulación"]
+      academic_year: ["Año académico"]
+      percentage: ["Porcentaje global", "Nota media en porcentaje"]

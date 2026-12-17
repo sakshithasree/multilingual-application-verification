@@ -1,0 +1,11 @@
+# Optional extras: LangGraph orchestration, dataset generator, tests, PostgreSQL
+langgraph>=0.2
+reportlab>=4.0
+faker>=24.0
+pytest>=8.0
+psycopg2-binary>=2.9
+# Primary OCR engine (large download, ~500 MB):
+# paddlepaddle
+# paddleocr
+pillow-heif>=0.16
+# Optional: sentence-transformers (meaning-based label matching with embeddings, ~1 GB with torch)

@@ -1,0 +1,3878 @@
+{
+  "applications": 120,
+  "documents": 473,
+  "system": {
+    "name_mismatch": {
+      "precision": 0.043,
+      "recall": 0.4,
+      "f1": 0.078,
+      "tp": 2,
+      "fp": 44,
+      "fn": 3
+    },
+    "dob_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "institution_mismatch": {
+      "precision": 0.333,
+      "recall": 0.125,
+      "f1": 0.182,
+      "tp": 1,
+      "fp": 2,
+      "fn": 7
+    },
+    "income_exceeds_limit": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "tp": 3,
+      "fp": 0,
+      "fn": 9
+    },
+    "expired_certificate": {
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "tp": 5,
+      "fp": 0,
+      "fn": 7
+    },
+    "missing_document": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 0.281,
+      "recall": 0.305,
+      "f1": 0.293,
+      "tp": 18,
+      "fp": 46,
+      "fn": 41
+    },
+    "false_alarm_rate_clean_apps": 0.42,
+    "false_alarm_rate_benign_variant_apps": 0.429
+  },
+  "baseline": {
+    "name_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    },
+    "dob_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "institution_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 8
+    },
+    "income_exceeds_limit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12
+    },
+    "expired_certificate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12
+    },
+    "missing_document": {
+      "precision": 0.058,
+      "recall": 1.0,
+      "f1": 0.11,
+      "tp": 7,
+      "fp": 113,
+      "fn": 0
+    },
+    "ALL": {
+      "precision": 0.058,
+      "recall": 0.119,
+      "f1": 0.078,
+      "tp": 7,
+      "fp": 113,
+      "fn": 52
+    },
+    "false_alarm_rate_clean_apps": 1.0,
+    "false_alarm_rate_benign_variant_apps": 1.0
+  },
+  "field_accuracy_by_language": {
+    "de": 0.151,
+    "en": 0.215,
+    "es": 0.198,
+    "fr": 0.221
+  },
+  "field_accuracy_by_format": {
+    "docx": 0.524,
+    "merged_pdf": 0.149,
+    "pdf": 0.165,
+    "photo": 0.158,
+    "scan": 0.161
+  },
+  "field_accuracy_by_field": {
+    "academic_year": 0.192,
+    "annual_income": 0.126,
+    "course": 0.111,
+    "dob": 0.186,
+    "father_name": 0.143,
+    "id_number": 0.25,
+    "institution": 0.175,
+    "issue_date": 0.331,
+    "name": 0.169,
+    "percentage": 0.171,
+    "valid_until": 0.286
+  },
+  "doc_type_accuracy_by_language": {
+    "de": 1.0,
+    "en": 1.0,
+    "es": 1.0,
+    "fr": 1.0
+  },
+  "doc_type_accuracy_by_format": {
+    "docx": 1.0,
+    "merged_pdf": 1.0,
+    "pdf": 1.0,
+    "photo": 1.0,
+    "scan": 1.0
+  },
+  "extractors": "rules",
+  "language_id_accuracy": 0.973,
+  "errors": [
+    {
+      "application_id": "APP-0001",
+      "gold": [],
+      "benign": [
+        "name_reordered"
+      ],
+      "system": [
+        "institution_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0002",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0004",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "id_number",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0005",
+      "gold": [
+        "name_mismatch"
+      ],
+      "benign": [],
+      "system": [],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "en",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0006",
+      "gold": [
+        "expired_certificate"
+      ],
+      "benign": [],
+      "system": [
+        "expired_certificate",
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "id_number",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0008",
+      "gold": [
+        "expired_certificate"
+      ],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "es",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0009",
+      "gold": [
+        "dob_mismatch",
+        "income_exceeds_limit"
+      ],
+      "benign": [],
+      "system": [],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0012",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0013",
+      "gold": [
+        "income_exceeds_limit"
+      ],
+      "benign": [
+        "accent_stripped"
+      ],
+      "system": [
+        "income_exceeds_limit",
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "annual_income",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0014",
+      "gold": [
+        "dob_mismatch",
+        "institution_mismatch"
+      ],
+      "benign": [],
+      "system": [
+        "institution_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "merged_pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "merged_pdf",
+          "field": "id_number",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0015",
+      "gold": [
+        "dob_mismatch"
+      ],
+      "benign": [
+        "uppercase"
+      ],
+      "system": [],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "id_number",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0016",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "course",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0018",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "course",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "percentage",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0019",
+      "gold": [],
+      "benign": [
+        "accent_stripped"
+      ],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0024",
+      "gold": [
+        "expired_certificate"
+      ],
+      "benign": [],
+      "system": [
+        "institution_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0025",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "valid_until",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0027",
+      "gold": [
+        "expired_certificate"
+      ],
+      "benign": [
+        "accent_stripped"
+      ],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0028",
+      "gold": [
+        "dob_mismatch"
+      ],
+      "benign": [
+        "name_reordered"
+      ],
+      "system": [],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "en",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "scan",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "valid_until",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "en",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0029",
+      "gold": [
+        "institution_mismatch"
+      ],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "valid_until",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0030",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "dob",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "scan",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "field": "percentage",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "fr",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0032",
+      "gold": [
+        "income_exceeds_limit"
+      ],
+      "benign": [],
+      "system": [],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0034",
+      "gold": [],
+      "benign": [],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "id_number",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "es",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0037",
+      "gold": [],
+      "benign": [
+        "accent_stripped"
+      ],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "valid_until",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "field": "issue_date",
+          "ok": true
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": false
+        },
+        {
+          "lang": "en",
+          "format": "merged_pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0038",
+      "gold": [],
+      "benign": [
+        "middle_initial"
+      ],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "institution",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "course",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": true
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "father_name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "field": "valid_until",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "scan",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "de",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    },
+    {
+      "application_id": "APP-0039",
+      "gold": [],
+      "benign": [
+        "middle_initial"
+      ],
+      "system": [
+        "name_mismatch"
+      ],
+      "baseline": [
+        "missing_document"
+      ],
+      "fields": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "es",
+          "format": "pdf",
+          "field": "id_number",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "name",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "course",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "dob",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "institution",
+          "ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "academic_year",
+          "ok": false
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "field": "percentage",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "name",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "father_name",
+          "ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "annual_income",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "issue_date",
+          "ok": false
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "field": "valid_until",
+          "ok": false
+        }
+      ],
+      "docs": [
+        {
+          "lang": "es",
+          "format": "pdf",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "en",
+          "format": "photo",
+          "type_ok": true,
+          "lang_ok": true
+        },
+        {
+          "lang": "fr",
+          "format": "docx",
+          "type_ok": true,
+          "lang_ok": true
+        }
+      ]
+    }
+  ]
+}

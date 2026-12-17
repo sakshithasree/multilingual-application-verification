@@ -1,0 +1,277 @@
+[
+  {
+    "application_id": "APP-0005",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "doc_type": "academic_record",
+        "language": "en",
+        "truth": {
+          "name": "Román Baena",
+          "dob": "2003-03-07",
+          "institution": "Lakeview Institute of Technology",
+          "academic_year": "2026-2027",
+          "percentage": 76.53
+        },
+        "page_start": 1,
+        "file": "doc1.docx",
+        "format": "docx"
+      },
+      {
+        "doc_type": "identity_proof",
+        "language": "es",
+        "truth": {
+          "name": "Román Baena",
+          "dob": "2003-03-07",
+          "id_number": "X9572674"
+        },
+        "page_start": 1,
+        "file": "doc2.jpg",
+        "format": "photo",
+        "rotation": 180
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "language": "en",
+        "truth": {
+          "name": "Román Plana",
+          "institution": "Lakeview Institute of Technology",
+          "course": "B.Tech. Electronics",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-10-25"
+        },
+        "page_start": 1,
+        "file": "doc3.pdf",
+        "format": "pdf"
+      },
+      {
+        "doc_type": "income_certificate",
+        "language": "es",
+        "truth": {
+          "name": "Román Baena",
+          "father_name": "Reyes Baena",
+          "annual_income": 44200.0,
+          "issue_date": "2026-07-15",
+          "valid_until": "2027-07-15"
+        },
+        "page_start": 1,
+        "file": "doc4.pdf",
+        "format": "pdf"
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "name_mismatch",
+        "doc_type": "bonafide_certificate",
+        "field": "name"
+      }
+    ],
+    "benign_variants": []
+  },
+  {
+    "application_id": "APP-0008",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "doc_type": "bonafide_certificate",
+        "language": "es",
+        "truth": {
+          "name": "Alexandrie Grégoire",
+          "institution": "Universidad del Norte",
+          "course": "Grado en Economía",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-10-17"
+        },
+        "page_start": 1,
+        "file": "doc1.docx",
+        "format": "docx"
+      },
+      {
+        "doc_type": "income_certificate",
+        "language": "fr",
+        "truth": {
+          "name": "Alexandrie Grégoire",
+          "father_name": "Thomas Grégoire",
+          "annual_income": 103300.0,
+          "issue_date": "2025-03-05",
+          "valid_until": "2026-03-05"
+        },
+        "page_start": 1,
+        "file": "doc2.pdf",
+        "format": "pdf"
+      },
+      {
+        "doc_type": "identity_proof",
+        "language": "de",
+        "truth": {
+          "name": "Alexandrie Grégoire",
+          "dob": "2006-10-17",
+          "id_number": "G6291192"
+        },
+        "page_start": 1,
+        "file": "doc3.pdf",
+        "format": "pdf"
+      },
+      {
+        "doc_type": "academic_record",
+        "language": "es",
+        "truth": {
+          "name": "Alexandrie Grégoire",
+          "dob": "2006-10-17",
+          "institution": "Universidad del Norte",
+          "academic_year": "2026-2027",
+          "percentage": 87.34
+        },
+        "page_start": 1,
+        "file": "doc4.jpg",
+        "format": "photo",
+        "rotation": 180
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "expired_certificate",
+        "doc_type": "income_certificate",
+        "field": "issue_date"
+      }
+    ],
+    "benign_variants": []
+  },
+  {
+    "application_id": "APP-0011",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "doc_type": "income_certificate",
+        "language": "es",
+        "truth": {
+          "name": "Ciríaco Ballesteros",
+          "father_name": "Jorge Ballesteros",
+          "annual_income": 212000.0,
+          "issue_date": "2026-10-02",
+          "valid_until": "2027-10-02"
+        },
+        "page_start": 1,
+        "file": "doc1.jpg",
+        "format": "photo",
+        "rotation": 0
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "language": "fr",
+        "truth": {
+          "name": "Ciríaco Ballesteros",
+          "institution": "Lycée Jean Moulin",
+          "course": "Licence d'informatique",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-11-17"
+        },
+        "page_start": 1,
+        "file": "bundle.pdf",
+        "format": "merged_pdf"
+      },
+      {
+        "doc_type": "identity_proof",
+        "language": "de",
+        "truth": {
+          "name": "Ciríaco Ballesteros",
+          "dob": "2003-03-02",
+          "id_number": "H9226130"
+        },
+        "page_start": 2,
+        "file": "bundle.pdf",
+        "format": "merged_pdf"
+      },
+      {
+        "doc_type": "academic_record",
+        "language": "fr",
+        "truth": {
+          "name": "Ciríaco Ballesteros",
+          "dob": "2003-03-02",
+          "institution": "Lycée Jean Moulin",
+          "academic_year": "2026-2027",
+          "percentage": 63.67
+        },
+        "page_start": 1,
+        "file": "doc4.pdf",
+        "format": "pdf"
+      }
+    ],
+    "planted_errors": [],
+    "benign_variants": []
+  },
+  {
+    "application_id": "APP-0013",
+    "application_date": "2026-12-01",
+    "files": [
+      {
+        "doc_type": "income_certificate",
+        "language": "fr",
+        "truth": {
+          "name": "Margaret Blot",
+          "father_name": "Thibaut Blot",
+          "annual_income": 373500.0,
+          "issue_date": "2026-11-11",
+          "valid_until": "2027-11-11"
+        },
+        "page_start": 1,
+        "file": "doc1.docx",
+        "format": "docx"
+      },
+      {
+        "doc_type": "academic_record",
+        "language": "de",
+        "truth": {
+          "name": "Margaret Blot",
+          "dob": "2006-05-13",
+          "institution": "Universität Waldberg",
+          "academic_year": "2026-2027",
+          "percentage": 82.09
+        },
+        "page_start": 1,
+        "file": "doc2.pdf",
+        "format": "pdf"
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "language": "de",
+        "truth": {
+          "name": "Margaret Blot",
+          "institution": "Universität Waldberg",
+          "course": "B.Sc. Informatik",
+          "academic_year": "2026-2027",
+          "issue_date": "2026-10-13"
+        },
+        "page_start": 1,
+        "file": "doc3.pdf",
+        "format": "pdf"
+      },
+      {
+        "doc_type": "identity_proof",
+        "language": "es",
+        "truth": {
+          "name": "Margaret Blot",
+          "dob": "2006-05-13",
+          "id_number": "Y7552948"
+        },
+        "page_start": 1,
+        "file": "doc4.jpg",
+        "format": "photo",
+        "rotation": 270
+      }
+    ],
+    "planted_errors": [
+      {
+        "type": "income_exceeds_limit",
+        "doc_type": "income_certificate",
+        "field": "annual_income"
+      }
+    ],
+    "benign_variants": [
+      {
+        "type": "accent_stripped",
+        "doc_type": "income_certificate"
+      }
+    ]
+  }
+]

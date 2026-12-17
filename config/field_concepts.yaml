@@ -1,0 +1,102 @@
+# Meaning-based field detection: a label belongs to a field when it contains at least
+# one "must" word, none of the "exclude" words, and (ideally) only field words + stopwords.
+# Words are compared accent-free and lower-case, tolerating 1 OCR typo in long words.
+# This lets the system understand label wordings it has never seen, e.g.
+# "Name of the Candidate", "Apellidos y nombre", "Total family income per annum".
+# Add words for new languages here (no code changes).
+
+stopwords: [of, the, a, an, his, her, its, de, du, des, la, le, les, del, el, los, las, der, die, das, den, dem,
+  von, vom, zum, zur, y, et, und, and, en, in, au, aux, per, por, para, pour, im, am, an, no, nr, num, n, o,
+  on, at, as, to, e, pro, por, or, ou, oder, sa, son, ses, su, sus, sein, seine, ihr, ihre, sr, sri, shri, mr, mrs, ms, s, d, l]
+
+fields:
+  name:
+    must: [name, names, nom, noms, nombre, nombres, prenom, prenoms, vorname, nachname, familienname, apellido, apellidos]
+    words: [candidate, applicant, student, students, etudiant, etudiante, eleve, alumno, alumna, estudiante,
+      studierende, studierenden, schuler, schulerin, bewerber, bewerberin, solicitante, candidat, candidate,
+      candidato, full, complet, complete, completo, vollstandiger, vollstandig, holder, titular, inhaber,
+      titulaire, beneficiary, beneficiaire, beneficiario, given, surname, family, first, last, lastname, firstname]
+    exclude: [father, mother, parent, parents, guardian, husband, spouse, pere, mere, padre, madre, vater, mutter,
+      eltern, institution, institute, school, college, university, etablissement, universite, hochschule, schule,
+      universidad, institucion, colegio, course, cours, kurs, curso, bank, user, file, company, firm, entreprise,
+      empresa, firma, signature, place, lieu, lugar, ort, officer, authority, issuing]
+
+  father_name:
+    must: [father, pere, padre, vater, parent, parents, guardian, tuteur, tutor, vormund, eltern, so, do, wo]
+    words: [name, names, nom, nombre, nombres, son, daughter, wife, fils, fille, hijo, hija, sohn, tochter, legal,
+      erziehungsberechtigter, erziehungsberechtigte, tutor, tuteur, legal]
+    exclude: [mother, mere, madre, mutter, date, occupation, profession, income]
+
+  dob:
+    must: [birth, born, naissance, nacimiento, nacido, nacida, geburtsdatum, geburt, geboren, geb, dob, birthdate, ne, nee, nac, nacim]
+    words: [date, fecha, datum, ne, nee, place, day]
+    exclude: [issue, expiry, lieu, lugar, ort, place]
+
+  id_number:
+    must: [id, identity, identite, identidad, identitat, ausweis, ausweisnummer, document, documento, dokument,
+      dokumentnummer, card, carte, tarjeta, aadhaar, aadhar, passport, passeport, pasaporte, reisepass, dni, nie,
+      cni, uid, personalausweis, cedula, ssn, enrolment]
+    words: [number, numero, num, nummer, no, nr, code, national, nationale, nacional]
+    exclude: [date, birth, name, names, nom, nombre, issue, expiry, valid, application, reference, ref]
+
+  annual_income:
+    must: [income, incomes, revenu, revenus, ressources, ingresos, ingreso, einkommen, jahreseinkommen,
+      haushaltseinkommen, einkunfte, einkuenfte, salary, salaire, salario, gehalt, earnings]
+    words: [annual, yearly, annum, annuel, annuelle, anual, anuales, jahrlich, jahrliches, family, household,
+      foyer, hogar, total, gross, brut, bruto, brutto, net, rs, inr, eur, usd, amount, montant, importe, betrag]
+    exclude: [tax, date, source, certificate, certificat, certificado]
+
+  issue_date:
+    must: [issue, issued, issuance, delivrance, delivre, emis, emise, emission, expedicion, expedido, emision,
+      ausstellung, ausstellungsdatum, ausgestellt, ausstelldatum, dated, fait, emitido, emitida, emis]
+    words: [date, fecha, datum, on, le, el, am, of, the]
+    exclude: [birth, expiry, valid]
+
+  valid_until:
+    must: [valid, validity, until, till, upto, expiry, expires, expiration, valable, valide, validite, valido,
+      vencimiento, caducidad, gultig, gultigkeit, ablauf, ablaufdatum, jusquau]
+    words: [date, fecha, datum, bis, hasta, jusqu, au, el, le]
+    exclude: [birth, issue]
+
+  institution:
+    must: [institution, institute, school, college, university, etablissement, ecole, lycee, universite, institut,
+      hochschule, universitat, schule, bildungseinrichtung, einrichtung, universidad, institucion, colegio,
+      centro, escuela, faculty, faculte, facultad, fakultat]
+    words: [name, nom, nombre, educational, educativo, educatif, of, the, attended, current]
+    exclude: [address, adresse, direccion, code, phone, telephone]
+
+  course:
+    must: [course, programme, program, degree, class, branch, stream, formation, filiere, cours, diplome,
+      studiengang, bildungsgang, kurs, curso, titulacion, carrera, grado, estudios, specialisation, major]
+    words: [name, nom, nombre, of, study, studies, etudes, current, enrolled]
+    exclude: [year, annee, ano, jahr, fee, fees, frais, duration]
+
+  academic_year:
+    must: [year, session, batch, annee, ano, studienjahr, schuljahr, jahr, semester, academique, academico]
+    words: [academic, universitaire, scolaire, akademisches, current, of, study, el, la, curso, school]
+    exclude: [birth, passing, income]
+
+  percentage:
+    must: [percentage, percent, pourcentage, porcentaje, prozent, prozentsatz, gesamtprozentsatz, moyenne, media,
+      promedio, aggregate, marks, cgpa, gpa, score, durchschnitt, gesamtergebnis, nota]
+    words: [overall, total, obtained, final, global, generale, general, gesamt, en, in, average, grade, result,
+      mark, notes]
+    exclude: [maximum, max, minimum, min, passing]
+
+  address:
+    must: [address, adresse, direccion, domicilio, anschrift, wohnort, wohnanschrift, residence, residential,
+      domicile, permanent, correspondence, residencia]
+    words: [postal, full, complete, current, present, permanent, of, the, home, house]
+    exclude: [email, mail, web, ip, office, issuing]
+
+# Words that identify the TYPE of a document from its heading area (top of page).
+doc_types:
+  identity_proof: [identity, identite, identidad, ausweis, personalausweis, card, carte, passport, passeport,
+    pasaporte, reisepass, aadhaar, aadhar, dni, cedula, identitatsnachweis]
+  income_certificate: [income, revenu, revenus, ressources, ingresos, einkommen, einkommensbescheinigung,
+    einkommensnachweis, salary, earnings]
+  academic_record: [marks, mark, sheet, grade, grades, transcript, notes, releve, bulletin, notas, expediente,
+    calificaciones, zeugnis, noten, notenubersicht, leistungsnachweis, result, results, statement, academic]
+  bonafide_certificate: [bonafide, bona, fide, enrolment, enrollment, scolarite, inscription, matricula, estudios,
+    immatrikulation, immatrikulationsbescheinigung, schulbescheinigung, studienbescheinigung, studying, enrolled,
+    student, attendance, study, studies]

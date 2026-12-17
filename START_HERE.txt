@@ -1,0 +1,54 @@
+AppVerify - Agentic Multilingual Application Verification
+=========================================================
+
+WHAT YOU NEED (once)
+  1. Python 3.10 or newer  ->  https://www.python.org/downloads/
+     During installation tick "Add python.exe to PATH".
+  2. About 500 MB of free disk space on C:.
+  3. (Optional, for scanned images) Tesseract OCR
+       https://github.com/UB-Mannheim/tesseract/wiki  -> download the Windows installer
+       During installation, under "Additional language data", tick French, German, Spanish.
+       Install to the default folder. The app finds it automatically.
+     Without Tesseract the app still works for PDF files; image files show a clear message.
+
+HOW TO RUN
+  1. Double-click  setup.bat   (only the first time; wait for "Setup complete")
+  2. Double-click  run.bat     (your browser opens http://localhost:8000)
+  3. In the dashboard: click "Choose Files", open the folder  samples\APP-0001,
+     select ALL files in it, click "Upload and verify".
+  Keep the black run.bat window open while you use the app. Close it to stop.
+
+WHAT YOU CAN UPLOAD
+  PDF (digital or scanned, several pages, even several documents merged in one PDF),
+  JPG / PNG / TIFF photos and scans (tilted, sideways or upside-down photos are fixed),
+  Word .docx files, iPhone .heic photos (after: python -m pip install pillow-heif).
+  Select ALL documents of ONE applicant together - the system cross-checks them.
+
+OPTIONAL: TURN ON THE VISION AI MODEL (best accuracy on difficult layouts/handwriting)
+  1. Copy the file  .env.example  and rename the copy to  .env
+  2. Open .env in Notepad and remove the # in front of ONE option:
+       Gemini (free key from https://aistudio.google.com/apikey; images go to Google), or
+       Ollama (local, private; install from https://ollama.com then run: ollama pull qwen2.5vl:3b)
+  3. Restart run.bat. The dashboard header shows "Vision model: ..." when it is on.
+  Without it the app still works fully offline (rules + layout extractors).
+
+SAME THING FROM POWERSHELL (type one line at a time, inside this folder)
+  python -m pip install --no-cache-dir -r requirements.txt
+  python -m uvicorn app.api:app --host 127.0.0.1 --port 8000
+  then open http://localhost:8000
+
+USEFUL PAGES
+  http://localhost:8000          dashboard
+  http://localhost:8000/docs     API (for showing the backend)
+  http://localhost:8000/api/health   which OCR engine and languages are active
+
+OPTIONAL EXTRAS (dataset generator, evaluation, tests, LangGraph)
+  python -m pip install --no-cache-dir -r requirements-dev.txt
+  python -m data_gen.generate --n 100 --out data\heldout --seed 7 --scan-ratio 0.5
+  python -m eval.evaluate --data data\heldout --workers 2
+  python -m pytest -q
+
+TEST ON REAL FORMS (XFUND: real French/German/Spanish forms, ~190 MB download, ~10 min)
+  python -m eval.xfund_eval --download --langs fr de es --workers 2
+  Results are saved to eval\results_xfund.json
+  Without LangGraph the same five agents run in sequence automatically.

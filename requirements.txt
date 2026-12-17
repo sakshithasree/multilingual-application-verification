@@ -1,0 +1,18 @@
+# Packages needed to RUN the app (kept small)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+sqlalchemy>=2.0
+pymupdf>=1.24
+opencv-python-headless>=4.9
+numpy>=1.26
+rapidfuzz>=3.6
+unidecode>=1.3
+langdetect>=1.0.9
+pyyaml>=6.0
+httpx>=0.27
+pytesseract>=0.3.10
+python-docx>=1.1          # read .docx files
+pillow>=10.0
+# Optional: pip install pillow-heif   (iPhone .heic photos)
